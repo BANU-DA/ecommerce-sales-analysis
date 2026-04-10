@@ -1,0 +1,43 @@
+CREATE DATABASE mydata;
+USE mydata;
+CREATE TABLE ecommerce (Order_ID INT,Customer_ID INT,Age INT,Gender VARCHAR(10),City VARCHAR(50),
+                        Product_ID INT,Product_Name VARCHAR(100),Category VARCHAR(50),Quantity INT,
+                        Price FLOAT,Discount FLOAT,Total_Amount FLOAT,Payment_Method VARCHAR(50),
+                        Order_Date DATE,Delivery_Date DATE,Order_Status VARCHAR(50));
+SELECT * FROM ecommerce;
+select count(*) from ecommerce;
+
+-- total sales 
+
+SELECT sum(Total_Amount) FROM ecommerce;
+SELECT ROUND(sum(Total_Amount),3) FROM ecommerce;
+
+-- top selling products
+SELECT Product_Name, SUM(Quantity) as Total_Sold 
+FROM ecommerce
+GROUP BY Product_Name
+ORDER BY Total_Sold DESC; 
+
+-- sales by city
+
+select city,sum(Total_Amount) 
+from ecommerce
+group by city;
+
+-- monthly sales
+SELECT MONTH(Order_Date) AS Month, SUM(Total_Amount) AS Sales
+FROM Ecommerce
+GROUP BY MONTH(Order_Date)
+ORDER BY Month;
+
+-- top customer
+SELECT Customer_ID, SUM(Total_Amount) AS Total_Spent
+FROM Ecommerce
+GROUP BY Customer_ID
+ORDER BY Total_Spent DESC;
+
+-- order status analysis
+
+SELECT Order_Status, COUNT(*) AS Count
+FROM Ecommerce
+GROUP BY Order_Status; 

@@ -1,0 +1,501 @@
+Order_ID,Customer_ID,Age,Gender,City,Product_ID,Product_Name,Category,Quantity,Price,Discount,Total_Amount,Payment_Method,Order_Date,Delivery_Date,Order_Status
+10001,1037,47,Male,Mumbai,236,Headphones,Accessories,1,4435.93,0.25,4435.68,Credit Card,2024-08-25,2024-08-30,Delivered
+10002,1235,54,Female,Hyderabad,337,Watch,Electronics,4,2752.6,0.05,11010.35,Debit Card,2024-08-02,2024-08-05,Delivered
+10003,1908,34,Female,Bangalore,438,Shoes,Clothing,4,3952.23,0.17,15808.75,Credit Card,2024-01-16,2024-01-21,Cancelled
+10004,1072,45,Female,Chennai,431,Shoes,Electronics,1,1104.58,0.2,1104.38,Debit Card,2024-11-30,2024-12-08,Cancelled
+10005,1767,26,Female,Bangalore,255,Shirt,Footwear,2,4342.93,0.12,8685.74,UPI,2024-01-07,2024-01-13,Delivered
+10006,1905,46,Female,Mumbai,309,Laptop,Accessories,2,1099.64,0.0,2199.28,Cash on Delivery,2024-09-14,2024-09-15,Returned
+10007,1715,20,Female,Delhi,269,Headphones,Electronics,1,462.87,0.1,462.77,Debit Card,2024-01-09,2024-01-15,Cancelled
+10008,1645,53,Male,Mumbai,466,Headphones,Footwear,3,2223.16,0.25,6669.23,Cash on Delivery,2024-09-24,2024-09-29,Delivered
+10009,1847,31,Male,Chennai,444,Shoes,Footwear,4,2864.5,0.02,11457.98,Cash on Delivery,2024-04-18,2024-04-19,Returned
+10010,1960,59,Female,Delhi,459,Laptop,Clothing,3,4859.56,0.03,14578.65,Cash on Delivery,2024-11-30,2024-12-02,Returned
+10011,1144,54,Female,Delhi,239,Laptop,Accessories,1,640.42,0.21,640.21,Credit Card,2024-12-02,2024-12-07,Returned
+10012,1129,54,Female,Hyderabad,237,Shoes,Accessories,1,1514.81,0.15,1514.66,UPI,2024-12-14,2024-12-18,Delivered
+10013,1972,58,Female,Bangalore,344,Mobile,Accessories,4,704.51,0.15,2817.89,Cash on Delivery,2024-09-19,2024-09-28,Returned
+10014,1583,36,Male,Chennai,481,Shoes,Footwear,4,2074.11,0.11,8296.33,Cash on Delivery,2024-08-20,2024-08-22,Cancelled
+10015,1749,51,Male,Delhi,435,Shirt,Footwear,4,1587.25,0.18,6348.82,Debit Card,2024-08-27,2024-08-28,Returned
+10016,1508,56,Female,Bangalore,328,Headphones,Clothing,4,2663.84,0.26,10655.1,Cash on Delivery,2024-11-28,2024-12-03,Cancelled
+10017,1390,58,Female,Bangalore,255,Mobile,Clothing,1,1871.63,0.08,1871.55,UPI,2024-03-05,2024-03-08,Returned
+10018,1281,43,Male,Bangalore,380,Laptop,Footwear,2,4655.49,0.25,9310.73,Credit Card,2024-06-03,2024-06-07,Returned
+10019,1178,57,Female,Chennai,406,Shirt,Footwear,1,3991.75,0.12,3991.63,Cash on Delivery,2024-12-29,2025-01-07,Returned
+10020,1276,55,Female,Mumbai,425,Headphones,Footwear,4,4332.85,0.15,17331.25,Credit Card,2024-04-01,2024-04-10,Returned
+10021,1254,20,Female,Bangalore,438,Watch,Clothing,3,821.6,0.22,2464.58,Cash on Delivery,2024-08-29,2024-08-31,Returned
+10022,1357,52,Female,Hyderabad,452,Laptop,Clothing,1,2960.34,0.08,2960.26,UPI,2024-09-21,2024-09-26,Cancelled
+10023,1914,46,Male,Delhi,200,Mobile,Clothing,1,1230.96,0.28,1230.68,UPI,2024-05-26,2024-06-02,Delivered
+10024,1468,32,Female,Hyderabad,342,Laptop,Clothing,2,4367.55,0.21,8734.89,UPI,2024-08-19,2024-08-25,Returned
+10025,1907,29,Female,Bangalore,454,Headphones,Accessories,2,272.09,0.19,543.99,UPI,2024-04-18,2024-04-22,Delivered
+10026,1252,44,Female,Mumbai,299,Watch,Electronics,4,707.57,0.08,2830.2,Cash on Delivery,2024-05-13,2024-05-16,Returned
+10027,1490,58,Male,Delhi,495,Watch,Footwear,1,2005.07,0.21,2004.86,Cash on Delivery,2024-02-15,2024-02-16,Delivered
+10028,1668,39,Male,Bangalore,271,Watch,Footwear,2,2130.05,0.08,4260.02,Cash on Delivery,2024-01-03,2024-01-11,Returned
+10029,1925,34,Female,Delhi,463,Shoes,Accessories,2,1530.66,0.24,3061.08,Credit Card,2024-10-07,2024-10-12,Delivered
+10030,1398,46,Male,Mumbai,344,Watch,Clothing,3,661.1,0.0,1983.3,UPI,2024-10-30,2024-10-31,Returned
+10031,1562,55,Male,Hyderabad,389,Mobile,Footwear,1,769.91,0.05,769.86,Debit Card,2024-07-04,2024-07-08,Returned
+10032,1580,59,Male,Bangalore,269,Laptop,Accessories,4,1726.13,0.17,6904.35,Credit Card,2024-10-22,2024-10-30,Delivered
+10033,1215,58,Male,Delhi,378,Laptop,Clothing,1,4763.81,0.21,4763.6,UPI,2024-08-25,2024-08-31,Cancelled
+10034,1983,29,Male,Chennai,258,Headphones,Electronics,4,1195.55,0.15,4782.05,Credit Card,2024-02-21,2024-02-22,Delivered
+10035,1753,40,Female,Mumbai,315,Shirt,Accessories,4,3786.95,0.26,15147.54,Debit Card,2024-01-10,2024-01-12,Delivered
+10036,1503,24,Female,Hyderabad,277,Shoes,Clothing,2,1439.31,0.29,2878.33,Credit Card,2024-06-14,2024-06-22,Returned
+10037,1478,50,Female,Chennai,429,Watch,Clothing,3,378.75,0.14,1136.11,Cash on Delivery,2024-03-10,2024-03-14,Delivered
+10038,1864,32,Male,Mumbai,211,Laptop,Accessories,1,277.05,0.23,276.82,Cash on Delivery,2024-09-28,2024-10-06,Delivered
+10039,1086,54,Female,Delhi,279,Watch,Clothing,1,932.99,0.15,932.84,Debit Card,2024-11-08,2024-11-15,Cancelled
+10040,1141,41,Female,Bangalore,423,Watch,Electronics,2,2418.0,0.2,4835.8,Cash on Delivery,2024-03-07,2024-03-09,Cancelled
+10041,1393,29,Male,Delhi,310,Laptop,Electronics,1,3828.33,0.07,3828.26,Credit Card,2024-06-14,2024-06-21,Returned
+10042,1007,53,Female,Chennai,462,Shoes,Clothing,4,3698.31,0.03,14793.21,Debit Card,2024-01-23,2024-01-25,Cancelled
+10043,1319,50,Female,Mumbai,306,Laptop,Accessories,4,1891.47,0.29,7565.59,Debit Card,2024-12-27,2024-12-28,Delivered
+10044,1829,45,Male,Chennai,397,Headphones,Electronics,1,2499.87,0.24,2499.63,UPI,2024-11-27,2024-12-05,Delivered
+10045,1534,56,Male,Hyderabad,450,Watch,Footwear,1,4107.55,0.09,4107.46,UPI,2024-01-19,2024-01-23,Cancelled
+10046,1313,18,Male,Hyderabad,413,Shirt,Accessories,1,4224.33,0.18,4224.15,UPI,2024-04-17,2024-04-22,Cancelled
+10047,1513,40,Female,Delhi,372,Headphones,Accessories,3,1735.6,0.11,5206.69,Credit Card,2024-11-23,2024-11-26,Cancelled
+10048,1896,51,Male,Hyderabad,398,Headphones,Footwear,2,220.47,0.05,440.89,UPI,2024-10-17,2024-10-25,Cancelled
+10049,1316,24,Male,Mumbai,463,Laptop,Accessories,3,425.27,0.13,1275.68,Debit Card,2024-06-17,2024-06-24,Returned
+10050,1209,54,Male,Mumbai,273,Shirt,Electronics,4,3741.48,0.09,14965.83,Debit Card,2024-02-22,2024-02-28,Cancelled
+10051,1264,36,Female,Mumbai,412,Shoes,Electronics,2,1508.63,0.0,3017.26,Cash on Delivery,2024-06-01,2024-06-04,Cancelled
+10052,1728,45,Female,Chennai,319,Watch,Electronics,3,2511.13,0.12,7533.27,Cash on Delivery,2024-02-19,2024-02-25,Cancelled
+10053,1653,46,Female,Bangalore,288,Mobile,Clothing,2,1121.75,0.28,2243.22,Credit Card,2024-05-14,2024-05-22,Cancelled
+10054,1627,55,Male,Bangalore,404,Laptop,Clothing,4,4266.14,0.25,17064.31,Cash on Delivery,2024-06-09,2024-06-15,Returned
+10055,1431,56,Male,Mumbai,449,Shirt,Electronics,3,2616.21,0.17,7848.46,Cash on Delivery,2024-11-18,2024-11-20,Cancelled
+10056,1633,48,Female,Bangalore,364,Shirt,Clothing,4,2730.37,0.1,10921.38,Cash on Delivery,2024-05-20,2024-05-27,Cancelled
+10057,1456,25,Female,Chennai,493,Shoes,Footwear,4,1582.78,0.07,6331.05,Credit Card,2024-02-28,2024-03-07,Delivered
+10058,1542,39,Male,Bangalore,243,Mobile,Electronics,3,2657.6,0.29,7972.51,Debit Card,2024-06-09,2024-06-15,Returned
+10059,1071,34,Female,Delhi,386,Watch,Footwear,1,209.43,0.17,209.26,Credit Card,2024-10-31,2024-11-02,Cancelled
+10060,1387,57,Male,Delhi,318,Headphones,Footwear,2,1531.02,0.07,3061.97,UPI,2024-08-26,2024-08-29,Returned
+10061,1454,47,Female,Mumbai,457,Laptop,Clothing,4,1874.06,0.07,7496.17,Debit Card,2024-10-28,2024-11-05,Cancelled
+10062,1917,29,Male,Mumbai,357,Shirt,Clothing,3,1562.96,0.29,4688.59,Debit Card,2024-07-02,2024-07-08,Returned
+10063,1561,32,Female,Chennai,248,Watch,Footwear,3,612.57,0.07,1837.64,Credit Card,2024-06-09,2024-06-13,Delivered
+10064,1313,58,Female,Mumbai,383,Shirt,Clothing,2,2704.55,0.03,5409.07,Debit Card,2024-09-28,2024-10-04,Returned
+10065,1515,48,Female,Delhi,245,Headphones,Accessories,1,3984.7,0.06,3984.64,Debit Card,2024-04-24,2024-04-27,Returned
+10066,1964,26,Female,Mumbai,208,Shirt,Electronics,1,4724.47,0.23,4724.24,UPI,2024-02-29,2024-03-06,Cancelled
+10067,1792,58,Female,Mumbai,490,Shirt,Clothing,2,2586.99,0.21,5173.77,Cash on Delivery,2024-07-03,2024-07-09,Returned
+10068,1497,48,Female,Delhi,229,Watch,Footwear,1,3050.02,0.13,3049.89,Cash on Delivery,2024-10-13,2024-10-20,Returned
+10069,1043,41,Male,Hyderabad,456,Headphones,Clothing,1,1596.13,0.24,1595.89,UPI,2024-11-18,2024-11-20,Returned
+10070,1588,20,Male,Delhi,407,Headphones,Clothing,4,915.97,0.16,3663.72,Debit Card,2024-01-28,2024-01-29,Delivered
+10071,1026,46,Female,Hyderabad,475,Laptop,Clothing,4,832.98,0.12,3331.8,UPI,2024-10-03,2024-10-06,Returned
+10072,1820,18,Female,Hyderabad,460,Shoes,Accessories,2,3715.33,0.04,7430.62,Cash on Delivery,2024-06-15,2024-06-21,Delivered
+10073,1336,57,Female,Hyderabad,496,Shirt,Clothing,3,3725.45,0.27,11176.08,Debit Card,2024-12-26,2024-12-28,Cancelled
+10074,1621,30,Male,Mumbai,488,Shoes,Clothing,2,1060.88,0.08,2121.68,Credit Card,2024-07-11,2024-07-13,Returned
+10075,1883,35,Female,Mumbai,270,Headphones,Accessories,1,2185.09,0.18,2184.91,UPI,2024-03-02,2024-03-05,Delivered
+10076,1297,51,Female,Chennai,463,Shoes,Clothing,1,3051.89,0.3,3051.59,Credit Card,2024-12-06,2024-12-09,Delivered
+10077,1466,28,Male,Bangalore,444,Headphones,Clothing,4,801.35,0.06,3205.34,UPI,2024-03-28,2024-04-01,Returned
+10078,1015,46,Male,Hyderabad,238,Headphones,Electronics,3,3969.77,0.29,11909.02,Debit Card,2024-03-08,2024-03-16,Delivered
+10079,1064,59,Female,Delhi,409,Shirt,Clothing,4,3175.96,0.2,12703.64,Credit Card,2024-03-10,2024-03-18,Cancelled
+10080,1196,29,Male,Hyderabad,357,Shirt,Footwear,4,3153.06,0.04,12612.2,Cash on Delivery,2024-03-07,2024-03-13,Cancelled
+10081,1025,23,Female,Mumbai,430,Laptop,Footwear,2,3565.8,0.23,7131.37,Credit Card,2024-09-28,2024-10-05,Delivered
+10082,1367,35,Female,Mumbai,203,Shoes,Electronics,1,4938.48,0.29,4938.19,Debit Card,2024-04-04,2024-04-07,Cancelled
+10083,1738,23,Female,Bangalore,378,Headphones,Electronics,2,2899.49,0.17,5798.81,Cash on Delivery,2024-08-29,2024-09-03,Returned
+10084,1471,40,Male,Hyderabad,291,Shoes,Accessories,1,4349.2,0.21,4348.99,Credit Card,2024-06-04,2024-06-12,Delivered
+10085,1903,32,Male,Hyderabad,377,Laptop,Electronics,2,2209.8,0.01,4419.59,Cash on Delivery,2024-08-09,2024-08-11,Returned
+10086,1282,41,Female,Hyderabad,242,Mobile,Accessories,2,3341.45,0.3,6682.6,UPI,2024-12-06,2024-12-08,Cancelled
+10087,1665,35,Female,Bangalore,270,Shoes,Footwear,2,4641.25,0.1,9282.4,Debit Card,2024-11-25,2024-11-27,Delivered
+10088,1616,28,Male,Delhi,208,Watch,Clothing,3,3387.92,0.01,10163.75,Debit Card,2024-12-22,2024-12-27,Delivered
+10089,1022,26,Female,Delhi,359,Laptop,Footwear,3,1654.79,0.24,4964.13,UPI,2024-08-26,2024-09-02,Delivered
+10090,1777,37,Male,Chennai,225,Headphones,Footwear,3,3175.74,0.29,9526.93,Cash on Delivery,2024-07-26,2024-08-04,Cancelled
+10091,1707,30,Female,Bangalore,425,Mobile,Footwear,3,1886.33,0.22,5658.77,UPI,2024-09-01,2024-09-08,Delivered
+10092,1999,43,Male,Hyderabad,461,Shirt,Accessories,3,1747.36,0.0,5242.08,Cash on Delivery,2024-02-06,2024-02-12,Returned
+10093,1126,31,Male,Hyderabad,316,Watch,Footwear,1,3128.98,0.02,3128.96,UPI,2024-10-06,2024-10-11,Delivered
+10094,1279,34,Female,Chennai,301,Laptop,Accessories,3,969.55,0.18,2908.47,Cash on Delivery,2024-04-07,2024-04-12,Returned
+10095,1381,22,Male,Chennai,294,Laptop,Clothing,4,2536.35,0.1,10145.3,Credit Card,2024-05-17,2024-05-26,Delivered
+10096,1356,42,Female,Delhi,224,Watch,Accessories,3,4739.04,0.26,14216.86,UPI,2024-10-29,2024-11-07,Cancelled
+10097,1155,45,Male,Mumbai,374,Shirt,Accessories,4,2042.79,0.26,8170.9,UPI,2024-03-27,2024-03-29,Returned
+10098,1933,22,Male,Hyderabad,220,Shoes,Electronics,2,1107.02,0.3,2213.74,Cash on Delivery,2024-03-16,2024-03-23,Returned
+10099,1313,21,Female,Mumbai,222,Watch,Footwear,3,2450.43,0.21,7351.08,UPI,2024-11-26,2024-12-05,Returned
+10100,1595,30,Female,Chennai,328,Laptop,Electronics,1,4236.36,0.26,4236.1,Cash on Delivery,2024-05-13,2024-05-15,Cancelled
+10101,1166,20,Female,Delhi,222,Watch,Clothing,3,4244.81,0.1,12734.33,UPI,2024-03-10,2024-03-16,Returned
+10102,1648,30,Female,Delhi,355,Mobile,Clothing,3,4173.46,0.03,12520.35,Cash on Delivery,2024-06-19,2024-06-22,Returned
+10103,1288,50,Male,Bangalore,429,Headphones,Electronics,4,255.08,0.26,1020.06,UPI,2024-10-16,2024-10-22,Cancelled
+10104,1418,50,Male,Mumbai,481,Mobile,Accessories,3,1481.79,0.09,4445.28,Credit Card,2024-08-15,2024-08-21,Returned
+10105,1778,33,Female,Chennai,312,Shirt,Accessories,3,4999.4,0.13,14998.07,Cash on Delivery,2024-07-23,2024-07-29,Cancelled
+10106,1279,54,Female,Mumbai,264,Shirt,Footwear,2,774.48,0.19,1548.77,Debit Card,2024-10-03,2024-10-08,Returned
+10107,1655,28,Female,Hyderabad,245,Mobile,Clothing,2,2552.43,0.18,5104.68,Debit Card,2024-11-09,2024-11-17,Cancelled
+10108,1751,30,Male,Bangalore,238,Watch,Accessories,3,3992.13,0.13,11976.26,Cash on Delivery,2024-05-09,2024-05-16,Delivered
+10109,1087,36,Female,Mumbai,385,Shirt,Footwear,1,786.63,0.12,786.51,Debit Card,2024-12-01,2024-12-03,Returned
+10110,1793,48,Male,Hyderabad,252,Shirt,Electronics,1,3379.56,0.04,3379.52,Cash on Delivery,2024-08-15,2024-08-18,Delivered
+10111,1967,23,Male,Chennai,488,Headphones,Accessories,3,2542.79,0.16,7628.21,Credit Card,2024-03-18,2024-03-20,Cancelled
+10112,1243,34,Male,Hyderabad,407,Mobile,Accessories,4,1132.59,0.07,4530.29,Cash on Delivery,2024-11-29,2024-12-01,Returned
+10113,1348,49,Female,Mumbai,361,Mobile,Electronics,2,4417.42,0.23,8834.61,Debit Card,2024-04-12,2024-04-17,Returned
+10114,1586,50,Male,Hyderabad,253,Laptop,Electronics,2,1071.14,0.2,2142.08,Cash on Delivery,2024-08-01,2024-08-03,Cancelled
+10115,1190,49,Female,Bangalore,340,Watch,Electronics,3,3267.45,0.02,9802.33,UPI,2024-02-20,2024-02-27,Returned
+10116,1302,53,Female,Delhi,318,Laptop,Clothing,2,3755.97,0.3,7511.64,Debit Card,2024-12-07,2024-12-13,Cancelled
+10117,1928,42,Female,Bangalore,296,Shoes,Accessories,2,2900.83,0.23,5801.43,UPI,2024-01-17,2024-01-21,Delivered
+10118,1728,33,Female,Hyderabad,233,Watch,Clothing,4,3218.44,0.07,12873.69,Cash on Delivery,2024-01-02,2024-01-11,Cancelled
+10119,1151,39,Female,Chennai,383,Laptop,Accessories,1,771.03,0.01,771.02,Cash on Delivery,2024-04-27,2024-04-30,Returned
+10120,1695,37,Male,Mumbai,254,Shirt,Clothing,1,1678.58,0.14,1678.44,UPI,2024-04-20,2024-04-24,Delivered
+10121,1321,31,Male,Mumbai,305,Watch,Footwear,4,3017.42,0.11,12069.57,Debit Card,2024-08-31,2024-09-04,Returned
+10122,1369,51,Female,Delhi,468,Shirt,Accessories,2,2098.23,0.16,4196.3,UPI,2024-04-15,2024-04-20,Delivered
+10123,1845,22,Male,Hyderabad,466,Laptop,Footwear,2,3386.94,0.2,6773.68,Credit Card,2024-02-27,2024-03-02,Returned
+10124,1771,57,Male,Chennai,281,Headphones,Electronics,2,4289.38,0.24,8578.52,UPI,2024-04-28,2024-05-06,Delivered
+10125,1896,21,Female,Hyderabad,278,Headphones,Electronics,1,1113.07,0.0,1113.07,Debit Card,2024-10-05,2024-10-09,Delivered
+10126,1253,52,Male,Hyderabad,454,Headphones,Clothing,1,4535.71,0.21,4535.5,Credit Card,2024-10-20,2024-10-29,Returned
+10127,1461,52,Male,Hyderabad,229,Mobile,Footwear,2,2039.24,0.09,4078.39,Debit Card,2024-11-12,2024-11-18,Delivered
+10128,1774,32,Male,Hyderabad,468,Shirt,Accessories,4,4727.0,0.3,18907.7,UPI,2024-07-25,2024-08-01,Returned
+10129,1564,36,Male,Mumbai,263,Shirt,Accessories,1,3163.44,0.25,3163.19,Cash on Delivery,2024-12-02,2024-12-03,Cancelled
+10130,1469,56,Male,Delhi,335,Mobile,Clothing,4,3992.46,0.17,15969.67,Credit Card,2024-08-06,2024-08-10,Delivered
+10131,1454,56,Male,Mumbai,270,Laptop,Electronics,3,2670.92,0.18,8012.58,Cash on Delivery,2024-05-08,2024-05-09,Returned
+10132,1514,35,Male,Hyderabad,264,Headphones,Footwear,4,2749.49,0.06,10997.9,Credit Card,2024-04-24,2024-04-26,Delivered
+10133,1588,23,Female,Hyderabad,434,Laptop,Footwear,3,1772.45,0.07,5317.28,Debit Card,2024-11-28,2024-11-29,Cancelled
+10134,1987,56,Female,Delhi,316,Headphones,Footwear,4,820.95,0.05,3283.75,Debit Card,2024-12-23,2024-12-26,Delivered
+10135,1149,45,Male,Chennai,470,Watch,Footwear,3,2042.35,0.11,6126.94,Cash on Delivery,2024-03-21,2024-03-25,Cancelled
+10136,1715,26,Male,Mumbai,387,Shirt,Electronics,1,1231.89,0.03,1231.86,Debit Card,2024-12-03,2024-12-06,Cancelled
+10137,1263,58,Female,Delhi,434,Laptop,Accessories,2,357.75,0.15,715.35,Credit Card,2024-05-15,2024-05-16,Returned
+10138,1077,23,Female,Bangalore,233,Watch,Footwear,3,1519.46,0.19,4558.19,Credit Card,2024-07-07,2024-07-10,Returned
+10139,1712,23,Male,Chennai,480,Mobile,Footwear,4,1066.77,0.04,4267.04,Credit Card,2024-12-14,2024-12-21,Delivered
+10140,1075,25,Female,Bangalore,203,Watch,Accessories,2,4402.55,0.1,8805.0,Debit Card,2024-12-27,2025-01-03,Returned
+10141,1332,32,Female,Delhi,497,Watch,Footwear,1,589.94,0.02,589.92,Credit Card,2024-01-24,2024-01-28,Delivered
+10142,1043,55,Male,Chennai,381,Shirt,Footwear,1,1082.7,0.16,1082.54,Cash on Delivery,2024-09-25,2024-09-29,Delivered
+10143,1532,59,Male,Hyderabad,296,Laptop,Clothing,1,3579.35,0.2,3579.15,UPI,2024-05-06,2024-05-15,Delivered
+10144,1542,32,Female,Delhi,282,Headphones,Accessories,3,4612.28,0.18,13836.66,Cash on Delivery,2024-09-28,2024-09-30,Cancelled
+10145,1548,51,Male,Hyderabad,318,Shirt,Electronics,4,1407.0,0.24,5627.76,Credit Card,2024-09-08,2024-09-13,Delivered
+10146,1871,45,Male,Delhi,364,Watch,Electronics,4,302.25,0.07,1208.93,Credit Card,2024-11-15,2024-11-21,Returned
+10147,1775,31,Female,Chennai,462,Shoes,Footwear,3,4810.42,0.19,14431.07,Cash on Delivery,2024-09-21,2024-09-27,Delivered
+10148,1813,48,Male,Chennai,315,Mobile,Footwear,2,3474.66,0.09,6949.23,Debit Card,2024-01-03,2024-01-11,Cancelled
+10149,1964,27,Female,Chennai,366,Shoes,Footwear,4,1691.18,0.03,6764.69,Credit Card,2024-05-25,2024-06-02,Returned
+10150,1569,21,Female,Hyderabad,440,Headphones,Electronics,4,2467.39,0.09,9869.47,Cash on Delivery,2024-04-13,2024-04-20,Delivered
+10151,1752,21,Female,Chennai,426,Shirt,Footwear,4,3076.43,0.02,12305.7,Cash on Delivery,2024-01-16,2024-01-25,Cancelled
+10152,1508,21,Female,Chennai,359,Laptop,Electronics,1,1994.57,0.29,1994.28,UPI,2024-10-08,2024-10-16,Cancelled
+10153,1210,51,Male,Delhi,262,Shoes,Electronics,3,4397.54,0.22,13192.4,UPI,2024-11-15,2024-11-17,Cancelled
+10154,1096,53,Male,Delhi,234,Mobile,Footwear,2,3685.63,0.03,7371.23,UPI,2024-02-21,2024-02-24,Delivered
+10155,1269,34,Female,Mumbai,242,Mobile,Electronics,4,4780.84,0.24,19123.12,UPI,2024-11-06,2024-11-08,Cancelled
+10156,1010,46,Male,Bangalore,290,Shirt,Electronics,2,1885.11,0.11,3770.11,Cash on Delivery,2024-10-10,2024-10-16,Cancelled
+10157,1279,55,Male,Mumbai,378,Mobile,Accessories,1,4698.44,0.27,4698.17,Debit Card,2024-10-27,2024-10-30,Delivered
+10158,1892,18,Female,Hyderabad,478,Headphones,Clothing,2,2499.68,0.15,4999.21,Cash on Delivery,2024-07-26,2024-07-29,Delivered
+10159,1849,55,Female,Mumbai,202,Laptop,Footwear,1,3283.15,0.26,3282.89,Credit Card,2024-09-17,2024-09-20,Returned
+10160,1903,47,Male,Hyderabad,328,Shoes,Accessories,2,3735.91,0.07,7471.75,Credit Card,2024-05-19,2024-05-22,Delivered
+10161,1889,36,Female,Delhi,292,Mobile,Accessories,4,4084.82,0.11,16339.17,UPI,2024-08-26,2024-08-29,Delivered
+10162,1152,32,Female,Chennai,461,Laptop,Accessories,1,2102.04,0.11,2101.93,Debit Card,2024-02-06,2024-02-07,Cancelled
+10163,1714,57,Male,Delhi,400,Shoes,Accessories,3,2350.14,0.03,7050.39,UPI,2024-05-29,2024-05-31,Cancelled
+10164,1476,24,Male,Delhi,209,Headphones,Accessories,3,4122.93,0.1,12368.69,UPI,2024-09-03,2024-09-07,Returned
+10165,1660,46,Female,Delhi,211,Headphones,Clothing,3,3644.27,0.2,10932.61,Debit Card,2024-09-11,2024-09-16,Delivered
+10166,1416,28,Female,Bangalore,298,Mobile,Clothing,4,4716.08,0.14,18864.18,Debit Card,2024-01-10,2024-01-18,Cancelled
+10167,1140,50,Female,Delhi,496,Headphones,Footwear,2,4902.07,0.26,9803.88,Credit Card,2024-03-31,2024-04-08,Returned
+10168,1193,47,Male,Mumbai,287,Shirt,Accessories,4,1058.78,0.08,4235.04,Cash on Delivery,2024-10-04,2024-10-12,Returned
+10169,1606,36,Male,Chennai,389,Headphones,Accessories,2,1294.01,0.11,2587.91,Debit Card,2024-01-13,2024-01-14,Returned
+10170,1572,54,Female,Delhi,330,Shoes,Footwear,3,3636.73,0.1,10910.09,Cash on Delivery,2024-02-15,2024-02-19,Returned
+10171,1489,47,Male,Hyderabad,421,Headphones,Clothing,4,3787.44,0.17,15149.59,Debit Card,2024-04-07,2024-04-10,Cancelled
+10172,1152,57,Female,Chennai,433,Shirt,Electronics,1,3095.26,0.06,3095.2,Debit Card,2024-08-24,2024-08-31,Delivered
+10173,1338,46,Female,Chennai,426,Shirt,Electronics,4,4411.04,0.05,17644.11,UPI,2024-10-11,2024-10-20,Returned
+10174,1883,47,Male,Hyderabad,229,Mobile,Clothing,3,1409.55,0.28,4228.37,Credit Card,2024-06-16,2024-06-20,Cancelled
+10175,1865,57,Male,Bangalore,322,Watch,Accessories,2,1829.54,0.11,3658.97,Cash on Delivery,2024-01-03,2024-01-11,Returned
+10176,1130,44,Male,Hyderabad,280,Watch,Footwear,4,2574.3,0.18,10297.02,Cash on Delivery,2024-02-17,2024-02-22,Cancelled
+10177,1492,45,Female,Mumbai,327,Watch,Clothing,2,1712.13,0.02,3424.24,UPI,2024-07-17,2024-07-18,Returned
+10178,1732,30,Male,Hyderabad,329,Shoes,Clothing,1,2818.11,0.04,2818.07,Debit Card,2024-01-19,2024-01-25,Delivered
+10179,1615,35,Male,Hyderabad,201,Mobile,Electronics,4,3475.89,0.03,13903.53,Credit Card,2024-08-30,2024-09-07,Delivered
+10180,1866,25,Female,Chennai,380,Shoes,Footwear,4,1257.76,0.24,5030.8,Debit Card,2024-12-13,2024-12-20,Cancelled
+10181,1266,45,Male,Hyderabad,313,Headphones,Accessories,3,2529.62,0.03,7588.83,Debit Card,2024-04-02,2024-04-03,Delivered
+10182,1694,25,Female,Delhi,403,Watch,Footwear,3,4966.31,0.15,14898.78,Debit Card,2024-11-25,2024-11-28,Delivered
+10183,1864,37,Female,Chennai,406,Mobile,Accessories,3,1755.97,0.05,5267.86,UPI,2024-11-17,2024-11-18,Cancelled
+10184,1489,50,Male,Chennai,390,Laptop,Accessories,4,369.74,0.08,1478.88,Cash on Delivery,2024-02-17,2024-02-19,Cancelled
+10185,1850,30,Male,Chennai,276,Shoes,Clothing,4,4123.29,0.26,16492.9,Cash on Delivery,2024-02-08,2024-02-11,Delivered
+10186,1470,56,Female,Chennai,248,Headphones,Accessories,2,2615.87,0.19,5231.55,Cash on Delivery,2024-07-26,2024-07-31,Cancelled
+10187,1198,50,Male,Bangalore,236,Headphones,Accessories,4,453.36,0.29,1813.15,Credit Card,2024-03-16,2024-03-22,Delivered
+10188,1706,48,Male,Delhi,249,Shirt,Electronics,3,4473.46,0.18,13420.2,Credit Card,2024-05-26,2024-05-31,Delivered
+10189,1327,40,Male,Bangalore,470,Shirt,Accessories,2,2141.67,0.0,4283.34,Debit Card,2024-06-26,2024-06-29,Returned
+10190,1999,23,Male,Mumbai,273,Mobile,Accessories,1,4660.51,0.12,4660.39,Debit Card,2024-07-10,2024-07-11,Returned
+10191,1176,45,Male,Bangalore,271,Shirt,Accessories,1,2129.98,0.01,2129.97,UPI,2024-07-17,2024-07-20,Returned
+10192,1566,49,Male,Chennai,480,Shirt,Accessories,3,568.79,0.09,1706.28,Cash on Delivery,2024-07-01,2024-07-03,Cancelled
+10193,1015,59,Male,Delhi,280,Shirt,Electronics,2,1377.45,0.14,2754.76,Debit Card,2024-06-19,2024-06-28,Delivered
+10194,1901,40,Male,Bangalore,380,Shirt,Clothing,1,1881.25,0.17,1881.08,UPI,2024-02-11,2024-02-12,Delivered
+10195,1401,30,Male,Bangalore,292,Headphones,Clothing,1,3803.5,0.07,3803.43,UPI,2024-01-21,2024-01-22,Cancelled
+10196,1170,40,Female,Delhi,302,Laptop,Electronics,4,1086.79,0.17,4346.99,Debit Card,2024-04-20,2024-04-25,Cancelled
+10197,1020,56,Male,Bangalore,463,Headphones,Accessories,2,2268.67,0.12,4537.22,UPI,2024-09-13,2024-09-20,Cancelled
+10198,1630,36,Male,Delhi,388,Headphones,Electronics,3,4391.58,0.15,13174.59,Debit Card,2024-10-22,2024-10-31,Delivered
+10199,1944,47,Male,Mumbai,209,Laptop,Clothing,1,2762.05,0.06,2761.99,UPI,2024-11-19,2024-11-25,Delivered
+10200,1278,47,Female,Bangalore,362,Laptop,Electronics,1,695.14,0.05,695.09,Debit Card,2024-05-29,2024-06-06,Delivered
+10201,1485,36,Male,Delhi,453,Headphones,Clothing,2,317.71,0.23,635.19,Credit Card,2024-03-27,2024-04-04,Cancelled
+10202,1909,49,Male,Chennai,268,Headphones,Footwear,2,3587.89,0.1,7175.68,UPI,2024-02-21,2024-02-22,Cancelled
+10203,1626,52,Female,Delhi,321,Headphones,Accessories,4,4899.81,0.19,19599.05,UPI,2024-04-23,2024-04-29,Delivered
+10204,1609,37,Male,Delhi,341,Laptop,Electronics,2,3968.79,0.17,7937.41,Credit Card,2024-08-18,2024-08-21,Delivered
+10205,1693,47,Male,Chennai,299,Shirt,Clothing,3,3870.69,0.27,11611.8,Cash on Delivery,2024-01-04,2024-01-07,Returned
+10206,1852,40,Female,Bangalore,328,Shoes,Accessories,2,3442.15,0.26,6884.04,Cash on Delivery,2024-01-09,2024-01-18,Cancelled
+10207,1010,33,Female,Chennai,234,Watch,Accessories,1,4018.41,0.13,4018.28,Debit Card,2024-04-18,2024-04-21,Returned
+10208,1096,25,Male,Bangalore,398,Laptop,Electronics,4,392.09,0.06,1568.3,UPI,2024-05-09,2024-05-16,Cancelled
+10209,1183,46,Female,Hyderabad,216,Laptop,Accessories,3,1470.47,0.19,4411.22,Debit Card,2024-01-10,2024-01-15,Delivered
+10210,1317,37,Female,Delhi,365,Watch,Accessories,2,3537.91,0.19,7075.63,UPI,2024-09-04,2024-09-09,Delivered
+10211,1568,45,Female,Hyderabad,473,Laptop,Accessories,2,4361.54,0.21,8722.87,Debit Card,2024-07-08,2024-07-17,Delivered
+10212,1729,37,Female,Hyderabad,366,Mobile,Electronics,1,3438.11,0.27,3437.84,Debit Card,2024-10-07,2024-10-10,Returned
+10213,1405,33,Male,Mumbai,327,Laptop,Footwear,3,1046.13,0.23,3138.16,Cash on Delivery,2024-02-07,2024-02-08,Delivered
+10214,1231,24,Female,Chennai,282,Mobile,Footwear,1,4694.28,0.19,4694.09,Credit Card,2024-12-17,2024-12-26,Delivered
+10215,1096,42,Male,Chennai,214,Shoes,Clothing,4,4536.22,0.18,18144.7,Cash on Delivery,2024-04-17,2024-04-18,Returned
+10216,1505,40,Female,Chennai,365,Laptop,Footwear,1,616.06,0.06,616.0,Cash on Delivery,2024-03-11,2024-03-13,Delivered
+10217,1979,29,Male,Delhi,451,Mobile,Accessories,4,1126.4,0.2,4505.4,Cash on Delivery,2024-06-28,2024-07-03,Delivered
+10218,1025,55,Female,Chennai,433,Mobile,Accessories,2,1520.93,0.24,3041.62,Debit Card,2024-12-05,2024-12-11,Delivered
+10219,1497,19,Female,Mumbai,361,Watch,Accessories,3,3744.38,0.28,11232.86,Cash on Delivery,2024-04-16,2024-04-24,Delivered
+10220,1910,47,Male,Delhi,377,Shirt,Electronics,2,4324.99,0.27,8649.71,Cash on Delivery,2024-11-25,2024-11-28,Delivered
+10221,1141,33,Male,Mumbai,405,Laptop,Electronics,1,2975.95,0.17,2975.78,Credit Card,2024-11-09,2024-11-10,Cancelled
+10222,1212,52,Female,Mumbai,299,Shoes,Accessories,3,1158.3,0.08,3474.82,Debit Card,2024-10-01,2024-10-06,Delivered
+10223,1628,40,Male,Delhi,359,Shoes,Accessories,1,2192.43,0.1,2192.33,Debit Card,2024-06-22,2024-06-29,Delivered
+10224,1811,40,Female,Bangalore,386,Shoes,Electronics,3,861.72,0.3,2584.86,Debit Card,2024-03-19,2024-03-25,Cancelled
+10225,1646,57,Female,Bangalore,324,Mobile,Footwear,3,4603.5,0.16,13810.34,Credit Card,2024-12-08,2024-12-11,Returned
+10226,1717,36,Female,Bangalore,401,Watch,Footwear,2,3869.75,0.24,7739.26,Cash on Delivery,2024-04-18,2024-04-22,Returned
+10227,1696,58,Male,Hyderabad,484,Shirt,Footwear,1,2649.03,0.18,2648.85,UPI,2024-02-20,2024-02-27,Returned
+10228,1955,34,Male,Bangalore,386,Laptop,Footwear,2,2377.16,0.15,4754.17,Cash on Delivery,2024-10-04,2024-10-08,Delivered
+10229,1911,35,Male,Hyderabad,422,Headphones,Footwear,3,669.64,0.1,2008.82,Debit Card,2024-08-09,2024-08-11,Cancelled
+10230,1536,42,Female,Chennai,469,Shirt,Footwear,3,1729.64,0.16,5188.76,UPI,2024-04-28,2024-05-02,Delivered
+10231,1137,56,Male,Delhi,238,Shoes,Footwear,3,779.04,0.0,2337.12,UPI,2024-04-30,2024-05-03,Cancelled
+10232,1450,18,Female,Chennai,291,Headphones,Clothing,4,3955.22,0.26,15820.62,UPI,2024-03-11,2024-03-18,Returned
+10233,1199,51,Female,Chennai,287,Watch,Electronics,2,2815.44,0.17,5630.71,Debit Card,2024-07-23,2024-07-25,Returned
+10234,1821,36,Male,Chennai,323,Laptop,Accessories,4,1290.93,0.01,5163.71,Debit Card,2024-07-27,2024-07-31,Cancelled
+10235,1325,25,Female,Mumbai,259,Shoes,Clothing,2,1276.17,0.25,2552.09,Cash on Delivery,2024-12-24,2025-01-01,Delivered
+10236,1420,32,Male,Hyderabad,374,Shoes,Accessories,3,1449.91,0.04,4349.69,Debit Card,2024-02-06,2024-02-13,Delivered
+10237,1869,54,Female,Chennai,495,Watch,Clothing,3,1682.59,0.01,5047.76,Cash on Delivery,2024-07-15,2024-07-19,Returned
+10238,1760,44,Female,Hyderabad,225,Watch,Electronics,3,2060.98,0.14,6182.8,Credit Card,2024-06-13,2024-06-18,Delivered
+10239,1021,50,Female,Hyderabad,488,Mobile,Clothing,3,1628.23,0.29,4884.4,Credit Card,2024-04-17,2024-04-24,Delivered
+10240,1296,19,Male,Hyderabad,358,Headphones,Accessories,4,3461.87,0.03,13847.45,Debit Card,2024-07-23,2024-07-26,Delivered
+10241,1077,42,Female,Bangalore,316,Mobile,Electronics,3,368.35,0.02,1105.03,Credit Card,2024-08-27,2024-09-02,Cancelled
+10242,1219,40,Male,Mumbai,369,Headphones,Electronics,3,1774.93,0.26,5324.53,Credit Card,2024-10-03,2024-10-11,Delivered
+10243,1689,52,Male,Chennai,385,Mobile,Electronics,4,3777.4,0.25,15109.35,Debit Card,2024-09-15,2024-09-21,Delivered
+10244,1369,48,Male,Mumbai,316,Laptop,Footwear,4,4725.48,0.25,18901.67,Credit Card,2024-04-27,2024-05-04,Returned
+10245,1303,39,Female,Delhi,373,Laptop,Accessories,1,4053.12,0.14,4052.98,Debit Card,2024-05-05,2024-05-06,Returned
+10246,1461,22,Male,Chennai,441,Mobile,Footwear,1,1355.97,0.13,1355.84,Credit Card,2024-04-29,2024-04-30,Cancelled
+10247,1424,21,Female,Mumbai,481,Mobile,Clothing,2,1317.99,0.12,2635.86,Credit Card,2024-04-12,2024-04-14,Cancelled
+10248,1462,36,Female,Bangalore,273,Mobile,Footwear,2,1113.62,0.17,2227.07,UPI,2024-10-19,2024-10-22,Delivered
+10249,1557,51,Female,Delhi,402,Headphones,Clothing,2,4435.99,0.22,8871.76,Cash on Delivery,2024-02-15,2024-02-18,Returned
+10250,1855,29,Male,Bangalore,334,Shirt,Footwear,1,1341.71,0.24,1341.47,UPI,2024-01-15,2024-01-24,Delivered
+10251,1656,29,Male,Mumbai,458,Watch,Footwear,3,3839.27,0.2,11517.61,Credit Card,2024-10-07,2024-10-12,Returned
+10252,1924,30,Male,Mumbai,230,Laptop,Accessories,3,1453.04,0.17,4358.95,UPI,2024-07-18,2024-07-26,Cancelled
+10253,1234,22,Male,Delhi,277,Shoes,Accessories,1,358.79,0.12,358.67,Credit Card,2024-10-13,2024-10-15,Delivered
+10254,1557,18,Male,Bangalore,406,Watch,Clothing,1,3720.55,0.1,3720.45,Debit Card,2024-04-18,2024-04-23,Delivered
+10255,1451,43,Female,Mumbai,498,Shoes,Clothing,2,3685.77,0.09,7371.45,Credit Card,2024-09-24,2024-09-25,Returned
+10256,1884,58,Male,Mumbai,474,Shirt,Electronics,3,627.0,0.09,1880.91,Debit Card,2024-06-27,2024-06-29,Returned
+10257,1322,25,Female,Hyderabad,411,Watch,Footwear,3,1768.17,0.2,5304.31,Credit Card,2024-03-13,2024-03-17,Returned
+10258,1974,25,Male,Mumbai,416,Watch,Accessories,4,4752.15,0.23,19008.37,Cash on Delivery,2024-07-15,2024-07-18,Returned
+10259,1302,51,Male,Bangalore,370,Headphones,Footwear,4,982.16,0.18,3928.46,Cash on Delivery,2024-08-22,2024-08-24,Delivered
+10260,1384,25,Male,Bangalore,224,Mobile,Accessories,1,616.03,0.07,615.96,UPI,2024-03-20,2024-03-27,Delivered
+10261,1413,52,Male,Bangalore,442,Laptop,Electronics,3,3054.1,0.06,9162.24,Debit Card,2024-05-06,2024-05-07,Cancelled
+10262,1063,22,Male,Hyderabad,350,Shirt,Electronics,3,4668.75,0.23,14006.02,Debit Card,2024-03-03,2024-03-10,Cancelled
+10263,1843,23,Female,Chennai,356,Mobile,Footwear,1,842.14,0.29,841.85,Cash on Delivery,2024-03-23,2024-03-25,Cancelled
+10264,1547,57,Male,Hyderabad,253,Laptop,Footwear,3,2662.46,0.0,7987.38,UPI,2024-02-05,2024-02-11,Delivered
+10265,1949,30,Female,Mumbai,358,Shoes,Clothing,3,3483.2,0.07,10449.53,UPI,2024-05-20,2024-05-24,Cancelled
+10266,1477,50,Male,Delhi,303,Shoes,Clothing,4,1024.78,0.24,4098.88,Debit Card,2024-07-28,2024-07-30,Cancelled
+10267,1545,39,Male,Chennai,312,Mobile,Electronics,3,254.05,0.22,761.93,Credit Card,2024-06-08,2024-06-16,Delivered
+10268,1642,46,Male,Chennai,438,Headphones,Electronics,3,4460.88,0.07,13382.57,Cash on Delivery,2024-03-11,2024-03-15,Returned
+10269,1468,25,Female,Mumbai,221,Shoes,Electronics,1,369.11,0.17,368.94,Cash on Delivery,2024-09-15,2024-09-21,Cancelled
+10270,1595,46,Female,Bangalore,355,Mobile,Clothing,4,1435.8,0.18,5743.02,UPI,2024-11-22,2024-11-29,Returned
+10271,1048,43,Male,Hyderabad,333,Shoes,Electronics,4,3328.08,0.22,13312.1,Debit Card,2024-03-26,2024-03-29,Delivered
+10272,1822,59,Female,Chennai,400,Shirt,Footwear,3,1571.76,0.14,4715.14,Cash on Delivery,2024-06-02,2024-06-11,Delivered
+10273,1288,51,Female,Chennai,282,Laptop,Footwear,3,246.6,0.12,739.68,Credit Card,2024-09-01,2024-09-03,Delivered
+10274,1253,19,Male,Delhi,438,Shoes,Electronics,3,2962.17,0.09,8886.42,UPI,2024-06-01,2024-06-10,Delivered
+10275,1668,31,Male,Delhi,248,Watch,Clothing,1,1677.4,0.07,1677.33,Cash on Delivery,2024-06-29,2024-07-08,Returned
+10276,1055,56,Female,Hyderabad,436,Shoes,Clothing,4,927.27,0.03,3709.05,Credit Card,2024-06-13,2024-06-18,Cancelled
+10277,1722,39,Male,Bangalore,452,Shoes,Accessories,4,4862.16,0.19,19448.45,Cash on Delivery,2024-09-14,2024-09-18,Returned
+10278,1287,45,Male,Chennai,224,Mobile,Accessories,1,991.87,0.2,991.67,Cash on Delivery,2024-03-30,2024-04-05,Cancelled
+10279,1028,56,Male,Chennai,306,Watch,Clothing,2,3690.73,0.21,7381.25,Credit Card,2024-03-03,2024-03-12,Cancelled
+10280,1222,38,Male,Chennai,368,Watch,Accessories,4,4475.48,0.0,17901.92,UPI,2024-07-13,2024-07-14,Delivered
+10281,1330,51,Male,Chennai,435,Mobile,Accessories,3,4321.83,0.13,12965.36,Cash on Delivery,2024-10-25,2024-10-31,Returned
+10282,1136,19,Female,Mumbai,368,Shoes,Clothing,1,1084.43,0.04,1084.39,Credit Card,2024-07-01,2024-07-09,Delivered
+10283,1109,49,Male,Chennai,375,Shirt,Accessories,4,1336.68,0.16,5346.56,Credit Card,2024-11-23,2024-11-26,Cancelled
+10284,1611,56,Female,Hyderabad,412,Watch,Footwear,2,288.14,0.29,575.99,Debit Card,2024-06-05,2024-06-06,Delivered
+10285,1032,46,Male,Chennai,461,Watch,Footwear,4,4670.75,0.15,18682.85,Debit Card,2024-12-25,2024-12-26,Returned
+10286,1520,29,Female,Bangalore,440,Shirt,Accessories,2,4458.18,0.11,8916.25,Credit Card,2024-01-24,2024-01-26,Cancelled
+10287,1596,53,Male,Bangalore,223,Shirt,Accessories,4,3058.24,0.24,12232.72,Debit Card,2024-05-17,2024-05-20,Delivered
+10288,1973,49,Male,Chennai,396,Laptop,Accessories,2,724.96,0.29,1449.63,Debit Card,2024-04-28,2024-05-05,Cancelled
+10289,1562,20,Male,Hyderabad,348,Shoes,Footwear,1,1033.0,0.09,1032.91,Credit Card,2024-04-28,2024-05-06,Delivered
+10290,1591,21,Male,Chennai,341,Shoes,Electronics,1,2969.41,0.24,2969.17,Debit Card,2024-01-09,2024-01-14,Delivered
+10291,1169,50,Male,Chennai,229,Mobile,Electronics,3,1407.95,0.3,4223.55,Credit Card,2024-09-05,2024-09-10,Cancelled
+10292,1832,28,Male,Bangalore,356,Headphones,Clothing,4,1640.82,0.03,6563.25,Credit Card,2024-04-03,2024-04-07,Cancelled
+10293,1620,50,Male,Delhi,442,Shoes,Footwear,3,1020.74,0.16,3062.06,UPI,2024-06-22,2024-06-23,Returned
+10294,1211,51,Female,Bangalore,382,Headphones,Accessories,3,1110.04,0.24,3329.88,UPI,2024-05-07,2024-05-09,Returned
+10295,1024,23,Female,Mumbai,391,Shirt,Clothing,3,2424.42,0.11,7273.15,Credit Card,2024-11-21,2024-11-27,Cancelled
+10296,1113,18,Female,Delhi,431,Mobile,Electronics,4,2647.4,0.13,10589.47,UPI,2024-08-30,2024-09-03,Delivered
+10297,1788,55,Male,Mumbai,260,Mobile,Clothing,2,2655.58,0.23,5310.93,Credit Card,2024-09-30,2024-10-05,Cancelled
+10298,1044,26,Male,Bangalore,397,Headphones,Clothing,4,4986.27,0.03,19945.05,UPI,2024-04-13,2024-04-18,Returned
+10299,1271,42,Male,Chennai,411,Shoes,Accessories,1,822.06,0.11,821.95,Credit Card,2024-12-25,2024-12-31,Delivered
+10300,1670,34,Female,Mumbai,300,Headphones,Electronics,1,3829.62,0.17,3829.45,Credit Card,2024-11-08,2024-11-17,Delivered
+10301,1475,50,Male,Bangalore,252,Watch,Electronics,3,4010.03,0.07,12030.02,Debit Card,2024-04-20,2024-04-25,Returned
+10302,1910,50,Male,Bangalore,292,Shirt,Accessories,2,3007.44,0.25,6014.63,Credit Card,2024-06-26,2024-07-01,Delivered
+10303,1499,59,Female,Hyderabad,296,Shirt,Accessories,3,2421.14,0.23,7263.19,Credit Card,2024-06-19,2024-06-28,Delivered
+10304,1787,42,Female,Bangalore,306,Shirt,Accessories,3,4488.45,0.29,13465.06,Debit Card,2024-03-26,2024-04-01,Cancelled
+10305,1251,39,Female,Mumbai,429,Watch,Clothing,2,4175.27,0.16,8350.38,Cash on Delivery,2024-08-23,2024-08-29,Returned
+10306,1666,45,Male,Hyderabad,257,Mobile,Accessories,4,441.4,0.03,1765.57,UPI,2024-12-11,2024-12-16,Returned
+10307,1235,53,Male,Delhi,239,Shirt,Footwear,1,4822.32,0.28,4822.04,Cash on Delivery,2024-07-05,2024-07-09,Returned
+10308,1086,22,Female,Hyderabad,278,Shoes,Footwear,4,235.23,0.25,940.67,Cash on Delivery,2024-08-13,2024-08-15,Cancelled
+10309,1391,50,Male,Chennai,261,Shirt,Accessories,2,2951.03,0.16,5901.9,Debit Card,2024-05-29,2024-06-07,Delivered
+10310,1739,42,Female,Hyderabad,306,Shoes,Electronics,3,2947.67,0.25,8842.76,Credit Card,2024-06-03,2024-06-12,Delivered
+10311,1053,56,Male,Delhi,438,Headphones,Electronics,1,4205.02,0.26,4204.76,Credit Card,2024-03-31,2024-04-09,Cancelled
+10312,1431,43,Female,Mumbai,333,Headphones,Footwear,2,2046.64,0.23,4093.05,UPI,2024-11-03,2024-11-06,Cancelled
+10313,1878,50,Female,Hyderabad,404,Watch,Clothing,2,637.0,0.17,1273.83,Credit Card,2024-07-05,2024-07-10,Cancelled
+10314,1444,58,Female,Hyderabad,353,Mobile,Clothing,3,2992.1,0.18,8976.12,UPI,2024-12-19,2024-12-22,Cancelled
+10315,1755,51,Male,Bangalore,455,Shirt,Electronics,3,319.26,0.25,957.53,Cash on Delivery,2024-07-17,2024-07-26,Returned
+10316,1290,24,Female,Hyderabad,322,Shirt,Accessories,3,1936.62,0.19,5809.67,Credit Card,2024-10-10,2024-10-17,Returned
+10317,1100,19,Female,Delhi,293,Shoes,Footwear,3,4929.52,0.06,14788.5,Credit Card,2024-05-11,2024-05-12,Returned
+10318,1740,49,Male,Hyderabad,493,Watch,Footwear,4,4370.14,0.21,17480.35,Cash on Delivery,2024-02-01,2024-02-05,Returned
+10319,1800,25,Female,Hyderabad,343,Mobile,Footwear,1,931.98,0.16,931.82,Credit Card,2024-09-23,2024-10-01,Delivered
+10320,1915,31,Female,Bangalore,241,Headphones,Footwear,1,4034.37,0.08,4034.29,UPI,2024-02-23,2024-02-27,Delivered
+10321,1451,21,Female,Bangalore,463,Laptop,Clothing,1,4092.79,0.0,4092.79,Cash on Delivery,2024-06-20,2024-06-24,Cancelled
+10322,1792,46,Male,Bangalore,330,Headphones,Footwear,3,4655.39,0.07,13966.1,Cash on Delivery,2024-06-01,2024-06-09,Delivered
+10323,1723,33,Male,Hyderabad,374,Shirt,Footwear,4,1277.04,0.2,5107.96,Credit Card,2024-01-23,2024-01-25,Returned
+10324,1229,47,Female,Delhi,275,Laptop,Clothing,4,2595.04,0.26,10379.9,UPI,2024-05-07,2024-05-13,Delivered
+10325,1606,20,Male,Chennai,380,Laptop,Clothing,1,4171.73,0.25,4171.48,UPI,2024-01-16,2024-01-19,Returned
+10326,1166,37,Female,Bangalore,266,Headphones,Accessories,4,3403.2,0.03,13612.77,Cash on Delivery,2024-09-07,2024-09-10,Delivered
+10327,1687,50,Male,Mumbai,440,Mobile,Footwear,3,3050.89,0.02,9152.65,Debit Card,2024-11-19,2024-11-24,Returned
+10328,1231,36,Male,Hyderabad,365,Shoes,Electronics,3,3329.48,0.23,9988.21,Cash on Delivery,2024-10-06,2024-10-15,Cancelled
+10329,1901,58,Male,Delhi,225,Headphones,Electronics,1,1344.88,0.09,1344.79,Credit Card,2024-02-24,2024-03-04,Returned
+10330,1079,52,Male,Hyderabad,392,Laptop,Accessories,3,322.59,0.08,967.69,UPI,2024-02-28,2024-03-08,Delivered
+10331,1575,48,Male,Bangalore,328,Shirt,Clothing,4,3734.03,0.0,14936.12,Cash on Delivery,2024-03-07,2024-03-15,Cancelled
+10332,1881,50,Male,Bangalore,252,Shoes,Electronics,3,1768.6,0.03,5305.77,UPI,2024-05-23,2024-05-24,Returned
+10333,1087,37,Male,Hyderabad,254,Mobile,Accessories,3,2008.43,0.04,6025.25,UPI,2024-12-13,2024-12-21,Delivered
+10334,1416,59,Male,Mumbai,327,Laptop,Clothing,4,3140.56,0.05,12562.19,Debit Card,2024-06-03,2024-06-04,Delivered
+10335,1810,38,Male,Chennai,363,Shoes,Electronics,2,3354.39,0.13,6708.65,UPI,2024-04-29,2024-05-06,Cancelled
+10336,1714,58,Female,Hyderabad,378,Headphones,Electronics,4,1173.91,0.24,4695.4,Cash on Delivery,2024-06-01,2024-06-06,Cancelled
+10337,1706,22,Female,Chennai,300,Headphones,Footwear,4,4164.95,0.24,16659.56,UPI,2024-06-03,2024-06-09,Delivered
+10338,1728,27,Female,Hyderabad,306,Shirt,Accessories,1,2024.99,0.27,2024.72,Cash on Delivery,2024-06-21,2024-06-23,Delivered
+10339,1738,18,Female,Bangalore,430,Headphones,Electronics,3,3232.37,0.13,9696.98,UPI,2024-08-25,2024-08-30,Cancelled
+10340,1670,44,Female,Bangalore,351,Shoes,Accessories,2,4838.77,0.21,9677.33,Credit Card,2024-03-21,2024-03-30,Delivered
+10341,1657,39,Male,Chennai,393,Mobile,Accessories,1,2910.97,0.15,2910.82,Cash on Delivery,2024-03-22,2024-03-25,Returned
+10342,1324,28,Female,Hyderabad,456,Headphones,Footwear,1,1922.77,0.01,1922.76,Cash on Delivery,2024-11-09,2024-11-17,Returned
+10343,1832,39,Female,Bangalore,488,Shoes,Electronics,1,3171.06,0.02,3171.04,Credit Card,2024-11-17,2024-11-23,Returned
+10344,1188,51,Male,Bangalore,304,Headphones,Accessories,3,2608.61,0.07,7825.76,Debit Card,2024-05-08,2024-05-16,Cancelled
+10345,1500,56,Male,Chennai,314,Shirt,Footwear,3,2371.41,0.29,7113.94,Credit Card,2024-06-10,2024-06-13,Delivered
+10346,1206,55,Female,Delhi,225,Watch,Clothing,4,3714.9,0.21,14859.39,Debit Card,2024-05-03,2024-05-07,Cancelled
+10347,1145,57,Male,Hyderabad,383,Watch,Clothing,3,4637.65,0.08,13912.87,Credit Card,2024-10-01,2024-10-10,Delivered
+10348,1167,51,Female,Delhi,269,Mobile,Clothing,4,2500.5,0.21,10001.79,Credit Card,2024-03-01,2024-03-10,Returned
+10349,1163,49,Male,Delhi,205,Laptop,Accessories,4,623.5,0.2,2493.8,UPI,2024-09-18,2024-09-19,Cancelled
+10350,1465,59,Male,Mumbai,470,Shirt,Footwear,2,2934.34,0.01,5868.67,UPI,2024-11-23,2024-12-01,Cancelled
+10351,1668,25,Male,Mumbai,415,Laptop,Electronics,4,1375.76,0.11,5502.93,Cash on Delivery,2024-09-01,2024-09-07,Returned
+10352,1662,23,Male,Bangalore,202,Shirt,Electronics,3,389.97,0.23,1169.68,UPI,2024-05-22,2024-05-27,Delivered
+10353,1806,24,Female,Mumbai,291,Shirt,Accessories,2,3983.07,0.02,7966.12,UPI,2024-12-02,2024-12-05,Delivered
+10354,1681,41,Female,Mumbai,264,Laptop,Footwear,4,1509.29,0.27,6036.89,UPI,2024-01-26,2024-01-29,Delivered
+10355,1458,40,Male,Bangalore,448,Headphones,Accessories,4,3929.94,0.28,15719.48,Credit Card,2024-12-26,2025-01-03,Cancelled
+10356,1717,57,Female,Delhi,426,Shoes,Accessories,1,2543.4,0.26,2543.14,Credit Card,2024-02-24,2024-03-01,Delivered
+10357,1326,49,Female,Delhi,287,Laptop,Electronics,3,1726.09,0.04,5178.23,UPI,2024-05-26,2024-05-29,Delivered
+10358,1665,55,Female,Mumbai,224,Shirt,Clothing,3,1707.32,0.17,5121.79,UPI,2024-07-31,2024-08-02,Delivered
+10359,1230,56,Female,Delhi,315,Laptop,Clothing,3,401.72,0.21,1204.95,UPI,2024-09-06,2024-09-12,Returned
+10360,1240,41,Male,Delhi,470,Headphones,Clothing,1,2765.12,0.27,2764.85,Cash on Delivery,2024-06-21,2024-06-26,Delivered
+10361,1048,46,Male,Delhi,440,Shoes,Footwear,3,4153.05,0.03,12459.12,Credit Card,2024-11-10,2024-11-15,Returned
+10362,1690,54,Female,Delhi,488,Laptop,Accessories,2,602.7,0.24,1205.16,Credit Card,2024-11-22,2024-11-24,Delivered
+10363,1958,20,Female,Delhi,441,Shoes,Footwear,1,721.08,0.08,721.0,Credit Card,2024-08-11,2024-08-15,Cancelled
+10364,1300,28,Male,Chennai,411,Headphones,Clothing,3,2740.43,0.18,8221.11,UPI,2024-06-25,2024-07-02,Cancelled
+10365,1617,38,Male,Delhi,348,Shoes,Clothing,4,3368.68,0.22,13474.5,Credit Card,2024-09-23,2024-09-26,Delivered
+10366,1182,18,Male,Delhi,399,Laptop,Clothing,3,3534.78,0.23,10604.11,UPI,2024-03-31,2024-04-01,Cancelled
+10367,1256,34,Female,Bangalore,355,Headphones,Accessories,2,1703.46,0.09,3406.83,Debit Card,2024-08-26,2024-09-04,Delivered
+10368,1342,48,Female,Chennai,365,Shoes,Footwear,4,381.33,0.18,1525.14,Credit Card,2024-02-16,2024-02-25,Delivered
+10369,1503,21,Male,Hyderabad,423,Laptop,Electronics,2,2189.9,0.09,4379.71,Cash on Delivery,2024-03-13,2024-03-19,Cancelled
+10370,1784,32,Male,Delhi,472,Shirt,Accessories,3,1285.01,0.3,3854.73,UPI,2024-10-11,2024-10-18,Cancelled
+10371,1275,23,Female,Bangalore,424,Headphones,Clothing,3,205.35,0.24,615.81,Credit Card,2024-03-16,2024-03-22,Cancelled
+10372,1777,28,Male,Mumbai,446,Laptop,Clothing,4,3491.44,0.12,13965.64,Credit Card,2024-05-11,2024-05-16,Returned
+10373,1624,45,Male,Delhi,445,Shoes,Electronics,4,4769.9,0.26,19079.34,Cash on Delivery,2024-06-29,2024-07-01,Cancelled
+10374,1732,51,Female,Bangalore,461,Laptop,Clothing,3,2077.53,0.22,6232.37,Credit Card,2024-02-03,2024-02-10,Cancelled
+10375,1051,26,Male,Mumbai,310,Headphones,Electronics,4,1641.43,0.28,6565.44,Credit Card,2024-03-22,2024-03-30,Cancelled
+10376,1879,22,Female,Chennai,266,Laptop,Clothing,2,2858.01,0.05,5715.97,UPI,2024-07-02,2024-07-04,Returned
+10377,1138,57,Male,Mumbai,449,Laptop,Clothing,3,4289.49,0.09,12868.38,Credit Card,2024-05-04,2024-05-09,Returned
+10378,1123,50,Male,Mumbai,422,Watch,Accessories,4,4015.84,0.03,16063.33,Cash on Delivery,2024-03-31,2024-04-01,Delivered
+10379,1324,51,Female,Chennai,378,Laptop,Electronics,3,3486.83,0.1,10460.39,UPI,2024-08-17,2024-08-19,Cancelled
+10380,1407,25,Female,Mumbai,202,Watch,Footwear,2,2274.11,0.11,4548.11,UPI,2024-05-01,2024-05-10,Delivered
+10381,1270,51,Female,Chennai,289,Headphones,Clothing,3,3514.08,0.19,10542.05,Debit Card,2024-04-13,2024-04-17,Cancelled
+10382,1703,32,Female,Chennai,232,Mobile,Electronics,4,1236.92,0.14,4947.54,Debit Card,2024-01-20,2024-01-23,Cancelled
+10383,1533,31,Male,Hyderabad,417,Mobile,Electronics,1,1562.93,0.22,1562.71,Cash on Delivery,2024-01-12,2024-01-18,Cancelled
+10384,1174,39,Female,Chennai,364,Laptop,Clothing,1,3933.54,0.08,3933.46,Debit Card,2024-05-03,2024-05-04,Delivered
+10385,1380,54,Male,Mumbai,266,Laptop,Clothing,1,4663.9,0.05,4663.85,Debit Card,2024-09-16,2024-09-21,Cancelled
+10386,1131,30,Male,Mumbai,449,Mobile,Electronics,1,1112.24,0.11,1112.13,Credit Card,2024-06-16,2024-06-20,Cancelled
+10387,1440,44,Male,Mumbai,211,Watch,Clothing,1,1621.1,0.13,1620.97,Debit Card,2024-01-31,2024-02-08,Delivered
+10388,1856,36,Female,Chennai,252,Shirt,Footwear,3,229.81,0.13,689.3,Cash on Delivery,2024-01-23,2024-01-29,Returned
+10389,1208,55,Female,Bangalore,315,Laptop,Accessories,2,2271.5,0.27,4542.73,Cash on Delivery,2024-04-24,2024-04-28,Delivered
+10390,1942,53,Male,Hyderabad,421,Mobile,Accessories,3,1209.42,0.08,3628.18,Debit Card,2024-09-12,2024-09-16,Returned
+10391,1566,30,Female,Bangalore,412,Headphones,Electronics,4,3278.84,0.11,13115.25,Cash on Delivery,2024-11-16,2024-11-21,Delivered
+10392,1975,59,Male,Mumbai,451,Mobile,Footwear,4,3606.03,0.06,14424.06,Cash on Delivery,2024-11-23,2024-11-30,Delivered
+10393,1583,53,Female,Bangalore,335,Mobile,Accessories,1,770.13,0.11,770.02,Debit Card,2024-02-05,2024-02-12,Cancelled
+10394,1508,43,Female,Chennai,438,Mobile,Clothing,4,594.29,0.12,2377.04,Cash on Delivery,2024-09-10,2024-09-14,Returned
+10395,1526,55,Female,Bangalore,397,Shirt,Electronics,4,4550.41,0.17,18201.47,Cash on Delivery,2024-06-23,2024-06-24,Delivered
+10396,1717,19,Female,Chennai,385,Headphones,Accessories,2,2068.35,0.08,4136.62,Cash on Delivery,2024-08-27,2024-09-01,Cancelled
+10397,1143,59,Female,Bangalore,289,Laptop,Footwear,2,2760.34,0.08,5520.6,Debit Card,2024-08-24,2024-09-02,Delivered
+10398,1409,18,Male,Delhi,324,Watch,Accessories,4,4823.56,0.22,19294.02,Cash on Delivery,2024-03-01,2024-03-03,Delivered
+10399,1821,33,Female,Mumbai,267,Mobile,Footwear,2,3843.46,0.27,7686.65,UPI,2024-05-11,2024-05-16,Returned
+10400,1724,46,Female,Hyderabad,305,Watch,Clothing,3,1762.59,0.04,5287.73,UPI,2024-05-30,2024-06-06,Cancelled
+10401,1505,58,Female,Delhi,402,Laptop,Accessories,4,612.08,0.05,2448.27,Debit Card,2024-10-14,2024-10-23,Returned
+10402,1954,24,Female,Hyderabad,468,Laptop,Clothing,4,2772.92,0.04,11091.64,Credit Card,2024-12-17,2024-12-24,Cancelled
+10403,1981,50,Male,Mumbai,224,Laptop,Clothing,3,1813.4,0.21,5439.99,Credit Card,2024-11-07,2024-11-11,Cancelled
+10404,1626,44,Female,Bangalore,411,Shoes,Electronics,3,304.09,0.06,912.21,Debit Card,2024-01-11,2024-01-15,Cancelled
+10405,1750,38,Female,Delhi,427,Shirt,Clothing,3,3901.53,0.18,11704.41,Credit Card,2024-11-30,2024-12-07,Delivered
+10406,1925,56,Female,Mumbai,222,Mobile,Footwear,3,2047.56,0.06,6142.62,UPI,2024-02-25,2024-02-26,Returned
+10407,1556,19,Female,Chennai,368,Shoes,Electronics,3,2942.34,0.25,8826.77,UPI,2024-05-26,2024-06-03,Cancelled
+10408,1037,34,Female,Mumbai,277,Laptop,Footwear,1,3827.57,0.09,3827.48,Cash on Delivery,2024-12-16,2024-12-20,Returned
+10409,1150,43,Female,Delhi,221,Headphones,Electronics,2,4716.07,0.2,9431.94,UPI,2024-08-03,2024-08-06,Delivered
+10410,1475,37,Female,Hyderabad,343,Laptop,Footwear,3,3139.15,0.04,9417.41,Debit Card,2024-09-28,2024-10-05,Cancelled
+10411,1438,48,Female,Mumbai,383,Mobile,Electronics,3,1713.9,0.09,5141.61,Cash on Delivery,2024-08-05,2024-08-06,Cancelled
+10412,1332,18,Male,Bangalore,396,Shirt,Footwear,2,728.37,0.09,1456.65,Credit Card,2024-02-24,2024-02-25,Cancelled
+10413,1524,39,Male,Mumbai,410,Mobile,Footwear,2,554.81,0.19,1109.43,UPI,2024-11-14,2024-11-17,Returned
+10414,1376,51,Female,Mumbai,467,Shoes,Footwear,1,1734.52,0.2,1734.32,UPI,2024-06-27,2024-06-29,Returned
+10415,1315,19,Male,Delhi,364,Shirt,Footwear,4,3372.03,0.25,13487.87,UPI,2024-03-18,2024-03-22,Cancelled
+10416,1922,43,Female,Delhi,385,Shoes,Clothing,1,3536.73,0.06,3536.67,Debit Card,2024-02-25,2024-02-26,Delivered
+10417,1972,56,Male,Hyderabad,227,Laptop,Electronics,4,1197.05,0.23,4787.97,Credit Card,2024-09-10,2024-09-18,Returned
+10418,1967,30,Female,Delhi,407,Watch,Accessories,3,597.42,0.21,1792.05,UPI,2024-07-13,2024-07-18,Delivered
+10419,1727,36,Female,Delhi,340,Laptop,Footwear,1,1666.45,0.17,1666.28,Credit Card,2024-06-13,2024-06-17,Cancelled
+10420,1423,31,Male,Hyderabad,329,Mobile,Accessories,1,2828.36,0.2,2828.16,Credit Card,2024-07-09,2024-07-14,Cancelled
+10421,1637,31,Male,Mumbai,391,Shoes,Electronics,1,3822.41,0.03,3822.38,Cash on Delivery,2024-04-11,2024-04-19,Delivered
+10422,1043,42,Female,Delhi,285,Watch,Footwear,4,2742.36,0.04,10969.4,UPI,2024-09-26,2024-09-28,Returned
+10423,1460,44,Male,Mumbai,454,Headphones,Clothing,1,1577.52,0.12,1577.4,Cash on Delivery,2024-07-12,2024-07-18,Delivered
+10424,1882,37,Female,Chennai,408,Headphones,Clothing,4,3196.06,0.21,12784.03,Cash on Delivery,2024-08-23,2024-08-30,Cancelled
+10425,1806,57,Male,Delhi,323,Laptop,Accessories,3,1471.22,0.05,4413.61,Cash on Delivery,2024-04-25,2024-05-02,Returned
+10426,1603,52,Male,Bangalore,284,Shirt,Footwear,3,3332.93,0.12,9998.67,Credit Card,2024-02-22,2024-02-23,Delivered
+10427,1624,33,Female,Delhi,355,Mobile,Clothing,1,4241.11,0.15,4240.96,UPI,2024-11-24,2024-11-28,Returned
+10428,1253,55,Female,Bangalore,421,Laptop,Accessories,3,3266.95,0.28,9800.57,Credit Card,2024-08-08,2024-08-13,Delivered
+10429,1837,56,Female,Hyderabad,335,Watch,Accessories,2,2915.03,0.02,5830.04,Cash on Delivery,2024-08-07,2024-08-16,Returned
+10430,1738,50,Female,Delhi,470,Shoes,Electronics,1,1674.28,0.25,1674.03,UPI,2024-08-14,2024-08-17,Returned
+10431,1417,54,Female,Hyderabad,212,Mobile,Clothing,1,4408.53,0.3,4408.23,Debit Card,2024-01-13,2024-01-15,Cancelled
+10432,1171,52,Male,Hyderabad,455,Headphones,Accessories,2,4946.35,0.08,9892.62,Debit Card,2024-06-30,2024-07-06,Delivered
+10433,1410,19,Male,Chennai,261,Shoes,Footwear,3,3931.9,0.27,11795.43,Cash on Delivery,2024-12-29,2025-01-06,Delivered
+10434,1696,50,Male,Delhi,476,Mobile,Electronics,1,2953.49,0.09,2953.4,Debit Card,2024-02-18,2024-02-23,Returned
+10435,1965,48,Female,Delhi,365,Mobile,Clothing,3,878.14,0.24,2634.18,UPI,2024-05-06,2024-05-14,Cancelled
+10436,1585,55,Male,Chennai,262,Watch,Clothing,3,1711.66,0.14,5134.84,UPI,2024-01-21,2024-01-22,Delivered
+10437,1308,25,Female,Bangalore,394,Shoes,Clothing,2,1960.92,0.18,3921.66,Debit Card,2024-03-17,2024-03-20,Returned
+10438,1601,50,Male,Delhi,400,Laptop,Footwear,2,1601.1,0.07,3202.13,Cash on Delivery,2024-04-09,2024-04-13,Returned
+10439,1539,59,Female,Hyderabad,461,Headphones,Accessories,2,2340.57,0.21,4680.93,Debit Card,2024-02-07,2024-02-13,Returned
+10440,1043,23,Male,Hyderabad,326,Mobile,Electronics,2,3131.04,0.04,6262.04,Credit Card,2024-12-29,2025-01-04,Returned
+10441,1001,19,Female,Chennai,327,Shoes,Footwear,3,1221.99,0.17,3665.8,Cash on Delivery,2024-09-28,2024-09-30,Cancelled
+10442,1338,51,Female,Mumbai,200,Headphones,Clothing,3,1398.85,0.15,4196.4,Debit Card,2024-09-17,2024-09-24,Returned
+10443,1127,48,Female,Delhi,458,Headphones,Accessories,2,738.32,0.25,1476.39,Credit Card,2024-09-01,2024-09-04,Returned
+10444,1606,36,Female,Delhi,433,Headphones,Electronics,1,1676.43,0.14,1676.29,Cash on Delivery,2024-09-21,2024-09-24,Returned
+10445,1992,35,Male,Hyderabad,332,Shirt,Electronics,3,2587.75,0.24,7763.01,UPI,2024-10-31,2024-11-05,Delivered
+10446,1410,36,Male,Mumbai,264,Watch,Footwear,2,2551.08,0.12,5102.04,Debit Card,2024-02-06,2024-02-14,Delivered
+10447,1852,49,Female,Chennai,235,Laptop,Clothing,1,4978.77,0.09,4978.68,Debit Card,2024-03-07,2024-03-12,Cancelled
+10448,1542,25,Male,Delhi,332,Mobile,Footwear,4,4909.32,0.24,19637.04,Debit Card,2024-05-26,2024-05-30,Cancelled
+10449,1871,39,Male,Mumbai,280,Mobile,Clothing,4,2295.5,0.13,9181.87,Cash on Delivery,2024-08-15,2024-08-24,Delivered
+10450,1064,36,Male,Hyderabad,214,Headphones,Accessories,3,4865.7,0.15,14596.95,Cash on Delivery,2024-06-21,2024-06-30,Returned
+10451,1150,45,Female,Mumbai,202,Mobile,Accessories,4,1229.11,0.17,4916.27,Cash on Delivery,2024-06-06,2024-06-08,Cancelled
+10452,1610,27,Male,Chennai,416,Watch,Footwear,4,2797.38,0.25,11189.27,Debit Card,2024-04-06,2024-04-11,Delivered
+10453,1820,22,Male,Chennai,328,Mobile,Clothing,3,2376.49,0.17,7129.3,UPI,2024-03-14,2024-03-16,Returned
+10454,1643,31,Female,Chennai,390,Laptop,Electronics,3,4844.52,0.12,14533.44,Cash on Delivery,2024-09-18,2024-09-20,Cancelled
+10455,1070,41,Female,Hyderabad,457,Mobile,Accessories,2,4213.65,0.05,8427.25,Cash on Delivery,2024-10-27,2024-10-29,Cancelled
+10456,1652,49,Male,Delhi,419,Laptop,Accessories,2,1227.91,0.21,2455.61,Debit Card,2024-05-09,2024-05-10,Delivered
+10457,1295,55,Female,Hyderabad,311,Shirt,Footwear,4,2309.79,0.26,9238.9,UPI,2024-09-06,2024-09-11,Cancelled
+10458,1230,18,Female,Hyderabad,324,Laptop,Accessories,4,1008.69,0.03,4034.73,Credit Card,2024-06-15,2024-06-17,Delivered
+10459,1083,36,Male,Bangalore,451,Headphones,Footwear,1,2739.62,0.14,2739.48,Credit Card,2024-09-02,2024-09-09,Delivered
+10460,1751,49,Male,Hyderabad,244,Laptop,Electronics,1,4008.73,0.28,4008.45,Debit Card,2024-04-27,2024-04-29,Returned
+10461,1176,19,Male,Hyderabad,313,Shirt,Footwear,3,372.22,0.17,1116.49,Credit Card,2024-06-09,2024-06-12,Cancelled
+10462,1317,38,Female,Mumbai,425,Watch,Footwear,2,1118.52,0.16,2236.88,Credit Card,2024-12-07,2024-12-16,Returned
+10463,1454,32,Female,Hyderabad,247,Headphones,Accessories,2,4891.79,0.02,9783.56,Cash on Delivery,2024-03-11,2024-03-17,Returned
+10464,1781,59,Female,Chennai,259,Headphones,Electronics,2,4811.83,0.16,9623.5,Cash on Delivery,2024-11-12,2024-11-13,Returned
+10465,1164,22,Male,Delhi,293,Mobile,Footwear,1,2871.64,0.2,2871.44,Credit Card,2024-01-04,2024-01-05,Returned
+10466,1279,43,Male,Chennai,282,Headphones,Footwear,1,3301.24,0.04,3301.2,Debit Card,2024-01-13,2024-01-22,Cancelled
+10467,1406,37,Male,Hyderabad,442,Watch,Clothing,3,1506.05,0.29,4517.86,Cash on Delivery,2024-01-12,2024-01-20,Cancelled
+10468,1450,45,Male,Delhi,338,Watch,Clothing,3,4770.04,0.06,14310.06,Cash on Delivery,2024-09-26,2024-09-29,Delivered
+10469,1634,46,Female,Chennai,309,Watch,Accessories,1,3414.92,0.2,3414.72,Credit Card,2024-06-05,2024-06-07,Delivered
+10470,1476,26,Male,Delhi,295,Laptop,Clothing,2,3400.68,0.08,6801.28,Debit Card,2024-05-11,2024-05-14,Cancelled
+10471,1249,30,Male,Delhi,273,Laptop,Accessories,3,253.3,0.03,759.87,Credit Card,2024-04-19,2024-04-20,Delivered
+10472,1490,29,Male,Chennai,490,Shirt,Electronics,2,4294.26,0.08,8588.44,Credit Card,2024-08-13,2024-08-17,Cancelled
+10473,1351,26,Male,Mumbai,429,Headphones,Footwear,4,3935.97,0.1,15743.78,Cash on Delivery,2024-12-22,2024-12-28,Returned
+10474,1565,28,Female,Bangalore,410,Headphones,Accessories,2,3487.64,0.14,6975.14,Credit Card,2024-11-22,2024-12-01,Returned
+10475,1905,41,Male,Hyderabad,379,Mobile,Footwear,3,3755.75,0.07,11267.18,UPI,2024-10-11,2024-10-17,Delivered
+10476,1681,42,Male,Bangalore,352,Shoes,Electronics,3,951.55,0.22,2854.43,Debit Card,2024-07-21,2024-07-28,Cancelled
+10477,1441,43,Male,Delhi,383,Mobile,Clothing,1,3650.12,0.24,3649.88,Credit Card,2024-04-28,2024-04-30,Cancelled
+10478,1856,36,Female,Bangalore,453,Laptop,Electronics,3,664.73,0.24,1993.95,Credit Card,2024-01-16,2024-01-19,Delivered
+10479,1365,36,Female,Mumbai,237,Laptop,Footwear,2,3593.36,0.21,7186.51,Debit Card,2024-10-24,2024-10-29,Cancelled
+10480,1758,23,Female,Chennai,257,Laptop,Footwear,1,212.63,0.08,212.55,Debit Card,2024-05-21,2024-05-25,Delivered
+10481,1733,39,Male,Bangalore,425,Watch,Footwear,3,3925.79,0.06,11777.31,Debit Card,2024-04-11,2024-04-15,Delivered
+10482,1756,27,Female,Delhi,287,Mobile,Electronics,4,2559.47,0.03,10237.85,Credit Card,2024-05-09,2024-05-10,Cancelled
+10483,1716,31,Male,Bangalore,441,Mobile,Electronics,2,1181.06,0.12,2362.0,Credit Card,2024-02-21,2024-02-25,Cancelled
+10484,1850,36,Male,Bangalore,244,Shoes,Clothing,2,3700.38,0.03,7400.73,UPI,2024-07-23,2024-07-29,Cancelled
+10485,1362,41,Female,Hyderabad,385,Mobile,Accessories,4,1715.14,0.2,6860.36,Credit Card,2024-11-07,2024-11-09,Returned
+10486,1907,49,Female,Mumbai,483,Watch,Clothing,2,4442.32,0.28,8884.36,Debit Card,2024-05-17,2024-05-24,Delivered
+10487,1105,51,Male,Chennai,446,Shirt,Footwear,1,1065.12,0.23,1064.89,Debit Card,2024-01-08,2024-01-12,Cancelled
+10488,1036,32,Male,Mumbai,255,Laptop,Clothing,3,4705.04,0.04,14115.08,Credit Card,2024-10-10,2024-10-14,Delivered
+10489,1112,58,Female,Hyderabad,263,Mobile,Clothing,1,4859.6,0.01,4859.59,Cash on Delivery,2024-01-06,2024-01-10,Cancelled
+10490,1144,26,Female,Bangalore,408,Mobile,Accessories,2,1661.53,0.1,3322.96,Cash on Delivery,2024-06-23,2024-06-30,Delivered
+10491,1158,19,Male,Chennai,256,Shirt,Clothing,1,4339.93,0.3,4339.63,Cash on Delivery,2024-07-25,2024-08-03,Delivered
+10492,1115,40,Female,Delhi,354,Headphones,Footwear,2,4242.46,0.09,8484.83,Credit Card,2024-12-17,2024-12-24,Delivered
+10493,1618,20,Female,Bangalore,253,Shoes,Electronics,2,2238.14,0.22,4476.06,Credit Card,2024-03-10,2024-03-18,Returned
+10494,1212,40,Male,Chennai,440,Shoes,Clothing,3,1945.69,0.21,5836.86,Debit Card,2024-04-19,2024-04-23,Delivered
+10495,1953,19,Male,Mumbai,366,Mobile,Footwear,1,1555.7,0.17,1555.53,Debit Card,2024-06-27,2024-07-01,Cancelled
+10496,1803,26,Female,Delhi,386,Headphones,Clothing,2,4967.54,0.11,9934.97,Cash on Delivery,2024-12-09,2024-12-17,Returned
+10497,1425,25,Female,Delhi,243,Laptop,Electronics,3,1427.6,0.06,4282.74,Debit Card,2024-03-01,2024-03-07,Cancelled
+10498,1337,41,Female,Mumbai,305,Shirt,Electronics,2,4619.24,0.29,9238.19,Debit Card,2024-12-09,2024-12-11,Delivered
+10499,1770,31,Male,Mumbai,219,Headphones,Footwear,2,2256.01,0.02,4512.0,Cash on Delivery,2024-04-17,2024-04-26,Delivered
+10500,1213,18,Male,Bangalore,275,Headphones,Electronics,3,4690.05,0.07,14070.08,Cash on Delivery,2024-06-04,2024-06-08,Delivered
